@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Student Survey Form</h1>
+    <p Id="description">Thank you for taking the time to fill out this survey</p>
+    <form id="survey-form">
+      <fieldset>
+        <legend>Student Personal Information</legend>
+      <label for="name" id="name-label">Name (required):</label>
+      <input type="text" id="name" name="name"placeholder="e.g., Alex Rosanio" required>
+      <label for="email" id="email-label">Email (required):</label>
+      <input type="email" id="email" name="email" placeholder="abc@gmail.com" required>
+      <label for="number" id="number-label">Number (optional):</label>
+      <input type="number"id="number" min="10" max="100" placeholder="e.g.,11">
+      <label for="dropdown">Which Year you are in?</label>
+      <select id="dropdown">
+        <option>1st Year</option>
+        <option>2nd Year</option>
+      </select>
+      </fieldset>
+      <fieldset>
+        <legend>Do you like the Faculty of our College?</legend>
+        <input type="radio" id="yes-option" name="student-opinion" value="yes"/>
+        <label for="yes-option">Yes</label>
+        <input type="radio" id="no-option" name="student=opinion" value="no"/>
+        <label for="no-option">No</label>
+      </fieldset>
+      
+      <fieldset>
+        <legend>Do you like the Infrastucture and Building of our College?</legend>
+        <input type="radio" id="yes-option" name="student-opinion" value="yes"/>
+        <label for="yes-option">Yes</label>
+        <input type="radio" id="no-option" name="student=opinion" value="no"/>
+        <label for="no-option">No</label>
+      </fieldset>
+
+
+      <fieldset>
+        <legend>What was the Reason behind choosing this College?</legend>
+        <input type="checkbox" id="location" name="reason" value="location">
+        <label for="location">Location</label>
+        <input type="checkbox" id="faculty" name="reason" value="faculty">
+        <label for="faculty">Faculty</label>
+        <input type="checkbox" id="education" name="reason" value="education">
+        <label for="location">Education</label>
+        <input type="checkbox" id="reputation" name="reason" value="reputation">
+        <label for="reputation">Reputation</label>
+        <input type="checkbox" id="infrastucture" name="reason" value="infrastucture">
+        <label for="infrastucture">Infrastucture</label>
+        <input type="checkbox" id="affordability" name="reason" value="affordability">
+        <label for="affordability">Affordability</label>
+        <input type="checkbox" id="social-ads" name="reason" value="social-ads">
+        <label for="social-ads">Social Ads</label>
+      </fieldset>
+      <label for="comments">Other Comments?</label>
+      <textarea cols="20" row="100" name="comments" id="comments"></textarea>
+      <button id="submit">Submit</button>
+      </form>
+
+  </body>
+</html>
